@@ -18,4 +18,4 @@ class Test
 }
 
 // Criando e chamando a classe direto
-(new Test("Robson", 42))->display();
+(new Test("Robson1", 42))->display();
